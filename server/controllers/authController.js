@@ -1,6 +1,6 @@
 import bcrypt from "bcryptjs";
-import User from "../models/User.js";
 import generateToken from "../utils/generateToken.js";
+import User from "../models/User.js";
 
 // @desc    Register a new user
 // @route   POST /api/auth/register
